@@ -1,0 +1,1 @@
+./train_lenet.sh 2>&1 | ../checker.py > output.txt
